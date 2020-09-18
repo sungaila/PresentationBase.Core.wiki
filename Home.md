@@ -4,10 +4,14 @@ Welcome to the PresentationBase.Core wiki!
 Small code snippets for most of the PresentationBase.Core features can be found here:
 
 ### Basics
-1. [ViewModel with bindable properties](https://github.com/sungaila/PresentationBase.Core/wiki/ViewModel-with-bindable-properties)
-2. [… and with property validation](https://github.com/sungaila/PresentationBase.Core/wiki/ViewModel-with-bindable-properties-and-validation)
-3. [… and ViewModel collections](https://github.com/sungaila/PresentationBase.Core/wiki/ViewModel-with-bindable-collections)
+* [ViewModel with bindable properties](https://github.com/sungaila/PresentationBase.Core/wiki/ViewModel-with-bindable-properties)
+* [… and with property validation](https://github.com/sungaila/PresentationBase.Core/wiki/ViewModel-with-bindable-properties-and-validation)
+* [… and ViewModel collections](https://github.com/sungaila/PresentationBase.Core/wiki/ViewModel-with-bindable-collections)
 
 ### Commands
-1. [ViewModel commands](https://github.com/sungaila/PresentationBase.Core/wiki/Commands)
-2. [… and asynchronous commands](https://github.com/sungaila/PresentationBase.Core/wiki/Asynchronous-Commands)
+* [ViewModel commands](https://github.com/sungaila/PresentationBase.Core/wiki/Commands)
+* [… and asynchronous commands](https://github.com/sungaila/PresentationBase.Core/wiki/Asynchronous-Commands)
+
+### Data Transfer Objects conversion
+* [ViewModel ↔ Data Transfer Object](https://github.com/sungaila/PresentationBase.Core/wiki/Conversion-between-ViewModel-and-Data-Transfer-Object)
+* [… and with nested ViewModels](https://github.com/sungaila/PresentationBase.Core/wiki/Conversion-between-nested-ViewModel-and-Data-Transfer-Object)
