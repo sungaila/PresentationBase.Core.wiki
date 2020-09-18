@@ -1,7 +1,7 @@
 Welcome to the <img src="https://raw.githubusercontent.com/sungaila/PresentationBase.Core/master/Icon.png" align="center" width="24" height="24" alt="PresentationBase.Core Logo"> PresentationBase.Core wiki!
 
 ## Quick start
-Small code snippets for most of the PresentationBase.Core features can be found here:
+Small code snippets for most features can be found here:
 
 ### Basics
 * [ViewModel with bindable properties](https://github.com/sungaila/PresentationBase.Core/wiki/ViewModel-with-bindable-properties)
