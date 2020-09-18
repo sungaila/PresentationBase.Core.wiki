@@ -1,4 +1,3 @@
-# Home
 Welcome to the PresentationBase.Core wiki!
 
 ## Quick start
