@@ -15,3 +15,5 @@ Small code snippets for most features can be found here:
 ### Data Transfer Objects conversion
 * [ViewModel ↔ Data Transfer Object](https://github.com/sungaila/PresentationBase.Core/wiki/Conversion-between-ViewModel-and-Data-Transfer-Object)
 * [… and with nested ViewModels](https://github.com/sungaila/PresentationBase.Core/wiki/Conversion-between-nested-ViewModel-and-Data-Transfer-Object)
+
+### [Transactions and undo with ViewModels](https://github.com/sungaila/PresentationBase.Core/wiki/Transactional-ViewModel)
