@@ -1,4 +1,4 @@
-Define a class, derive from `PresentationBase.ViewModelCommand<>` and pass your ViewModel as the generic type.
+Define a class, derive from `PresentationBase.ViewModelCommand<>` and pass your ViewModel as the generic type. Make sure there is a parameterless constructor (or none at all).
 
 Override `CanExecute` to define when the command can or cannot be executed.
 
